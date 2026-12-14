@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Smart Rewards Program - $750 Gift Card</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display (for elegant serif headings) & Inter (for clean UI text) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            red: '#C4122F',
+                            redDark: '#A00E26',
+                            blueStart: '#0055D4',
+                            blueEnd: '#0036A0',
+                            surface: '#F4F6FA',
+                            border: '#E5E9F2',
+                        }
+                    },
+                    boxShadow: {
+                        'card': '0 20px 35px -10px rgba(0, 68, 180, 0.38)',
+                        'sticky': '0 -4px 20px rgba(0, 0, 0, 0.06)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Subtle card shine and smooth interactions */
+        .gift-card-bg {
+            background: linear-gradient(135deg, #005CE6 0%, #0044B8 55%, #002F87 100%);
+        }
+        .sticky-bar {
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-900 font-sans antialiased selection:bg-brand-red selection:text-white">
+
+    <!-- Main Mobile-First Container -->
+    <main class="max-w-md mx-auto px-5 pt-7 pb-28">
+        
+        <!-- Header / Brand Logo -->
+        <header class="text-center pb-5 border-b border-slate-100">
+            <h2 class="font-serif font-extrabold text-[26px] tracking-[0.06em] text-brand-red leading-none">
+                PET SMART
+            </h2>
+            <p class="text-[9.5px] font-medium tracking-[0.22em] text-slate-400 mt-1.5 uppercase">
+                Pets &middot; Food &middot; Toys &amp; Treats
+            </p>
+        </header>
+
+        <!-- Decorative Diamond Divider -->
+        <div class="flex items-center justify-center gap-3 my-5">
+            <div class="h-px w-10 bg-slate-200"></div>
+            <div class="w-1.5 h-1.5 bg-brand-red rotate-45"></div>
+            <div class="h-px w-10 bg-slate-200"></div>
+        </div>
+
+        <!-- Hero Section -->
+        <section class="text-center mb-7">
+            <h1 class="font-serif font-extrabold text-[34px] leading-[1.12] text-slate-900 tracking-tight">
+                PET SMART <span class="text-brand-red italic font-bold">Rewards</span><br>
+                Program
+            </h1>
+            <p class="text-[13.5px] text-slate-500 mt-3">
+                Claim your <strong class="text-slate-900 font-semibold">$750 PET SMART gift reward</strong>
+            </p>
+        </section>
+
+        <!-- Digital Gift Card Component -->
+        <section class="mb-9">
+            <div class="gift-card-bg relative w-full max-w-[340px] mx-auto aspect-[1.6/1] rounded-2xl p-5 sm:p-6 text-white shadow-card overflow-hidden flex flex-col justify-between transition-transform duration-300 hover:-translate-y-0.5">
+                <!-- Decorative Background Circles -->
+                <div class="absolute -right-12 -top-10 w-44 h-44 rounded-full bg-white/10 pointer-events-none"></div>
+                <div class="absolute -left-10 -bottom-16 w-40 h-40 rounded-full bg-blue-400/15 pointer-events-none"></div>
+
+                <!-- Card Top Row -->
+                <div class="flex justify-between items-start relative z-10">
+                    <span class="text-[11px] font-bold tracking-[0.14em] uppercase opacity-95">
+                        PET SMART
+                    </span>
+                    <div class="text-right text-[8.5px] font-medium tracking-[0.12em] uppercase leading-tight opacity-85">
+                        Digital<br>Reward
+                    </div>
+                </div>
+
+                <!-- Card Center Value -->
+                <div class="relative z-10 my-auto pt-1">
+                    <p class="text-[9px] font-medium tracking-[0.14em] uppercase opacity-80 mb-0.5">
+                        Reward Value
+                    </p>
+                    <div class="flex items-start font-serif font-bold leading-none">
+                        <span class="text-[42px] sm:text-[46px] tracking-tight">$750</span>
+                        <span class="text-[16px] mt-1.5 ml-0.5 opacity-90">.00</span>
+                    </div>
+                </div>
+
+                <!-- Card Bottom Row -->
+                <div class="relative z-10 pt-3 border-t border-white/20 flex justify-between items-center">
+                    <span class="text-[9.5px] font-medium tracking-[0.14em] uppercase opacity-90">
+                        Gift Card
+                    </span>
+                    <!-- Paw Icon Badge -->
+                    <div class="w-6 h-6 rounded-full bg-white/20 flex items-center justify-center backdrop-blur-sm">
+                        <svg class="w-3.5 h-3.5 text-white" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12 13.5c-2.2 0-4.2 1.4-4.7 3.4-.3 1.2.6 2.6 2 2.6.9 0 1.7-.4 2.7-.4s1.8.4 2.7.4c1.4 0 2.3-1.4 2-2.6-.5-2-2.5-3.4-4.7-3.4zM6.5 11.5c1.1 0 2-.9 2-2.2s-.9-2.2-2-2.2-2 .9-2 2.2.9 2.2 2 2.2zm11 0c1.1 0 2-.9 2-2.2s-.9-2.2-2-2.2-2 .9-2 2.2.9 2.2 2 2.2zM9.8 7.8c1.1 0 2-1 2-2.3s-.9-2.3-2-2.3-2 1-2 2.3.9 2.3 2 2.3zm4.4 0c1.1 0 2-1 2-2.3s-.9-2.3-2-2.3-2 1-2 2.3.9 2.3 2 2.3z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="mb-9">
+            <h3 class="text-center text-[10px] font-bold tracking-[0.18em] text-brand-red uppercase mb-3.5">
+                How It Works
+            </h3>
+
+            <div class="space-y-2.5">
+                <!-- Step 1 -->
+                <div class="flex items-center gap-3.5 bg-brand-surface border border-brand-border rounded-xl px-4 py-3">
+                    <span class="flex-shrink-0 w-6 h-6 rounded-full bg-brand-red text-white text-[11px] font-bold flex items-center justify-center">
+                        1
+                    </span>
+                    <span class="text-[13.5px] font-medium text-slate-800">
+                        Click "Claim Now"
+                    </span>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="flex items-center gap-3.5 bg-brand-surface border border-brand-border rounded-xl px-4 py-3">
+                    <span class="flex-shrink-0 w-6 h-6 rounded-full bg-brand-red text-white text-[11px] font-bold flex items-center justify-center">
+                        2
+                    </span>
+                    <span class="text-[13.5px] font-medium text-slate-800">
+                        Enter your email and basic info
+                    </span>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="flex items-center gap-3.5 bg-brand-surface border border-brand-border rounded-xl px-4 py-3">
+                    <span class="flex-shrink-0 w-6 h-6 rounded-full bg-brand-red text-white text-[11px] font-bold flex items-center justify-center">
+                        3
+                    </span>
+                    <span class="text-[13.5px] font-medium text-slate-800">
+                        Complete the simple verification
+                    </span>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="flex items-center gap-3.5 bg-brand-surface border border-brand-border rounded-xl px-4 py-3">
+                    <span class="flex-shrink-0 w-6 h-6 rounded-full bg-brand-red text-white text-[11px] font-bold flex items-center justify-center">
+                        4
+                    </span>
+                    <span class="text-[13.5px] font-medium text-slate-800">
+                        Enjoy your $750 PET SMART reward
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Member Vouches / Reviews Section -->
+        <section>
+            <div class="text-center mb-4">
+                <p class="text-[10px] font-bold tracking-[0.18em] text-brand-red uppercase mb-1.5">
+                    Member Vouches
+                </p>
+                <h2 class="font-serif font-extrabold text-[26px] text-slate-900 leading-tight">
+                    What <span class="text-brand-red italic font-bold">Members</span> Say
+                </h2>
+                <div class="flex items-center justify-center gap-1.5 mt-1.5">
+                    <div class="flex text-brand-red text-[11px] tracking-tighter" aria-label="5 out of 5 stars">
+                        &#9733;&#9733;&#9733;&#9733;&#9733;
+                    </div>
+                    <span class="text-[11px] text-slate-500 font-medium">
+                        4.9 &middot; 9,241 reviews
+                    </span>
+                </div>
+            </div>
+
+            <div class="space-y-3">
+                <!-- Review 1 -->
+                <article class="bg-brand-surface border border-brand-border rounded-xl p-4">
+                    <div class="flex items-center justify-between mb-1.5">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-7 h-7 rounded-full bg-brand-red text-white text-xs font-bold flex items-center justify-center">
+                                J
+                            </div>
+                            <span class="text-[13px] font-semibold text-slate-900">Jessica M.</span>
+                        </div>
+                        <span class="text-[10.5px] text-slate-400">2 hours ago</span>
+                    </div>
+                    <div class="text-brand-red text-[11px] mb-1.5 tracking-tighter">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="text-[12.5px] text-slate-600 leading-relaxed">
+                        Super quick steps and got my digital reward right to my inbox. Pet essentials are covered!
+                    </p>
+                </article>
+
+                <!-- Review 2 -->
+                <article class="bg-brand-surface border border-brand-border rounded-xl p-4">
+                    <div class="flex items-center justify-between mb-1.5">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-7 h-7 rounded-full bg-brand-red text-white text-xs font-bold flex items-center justify-center">
+                                D
+                            </div>
+                            <span class="text-[13px] font-semibold text-slate-900">Daniel R.</span>
+                        </div>
+                        <span class="text-[10.5px] text-slate-400">5 hours ago</span>
+                    </div>
+                    <div class="text-brand-red text-[11px] mb-1.5 tracking-tighter">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="text-[12.5px] text-slate-600 leading-relaxed">
+                        Thought it would take forever, but verification was easy. Picked up food, toys, and treats for my pets.
+                    </p>
+                </article>
+
+                <!-- Review 3 -->
+                <article class="bg-brand-surface border border-brand-border rounded-xl p-4">
+                    <div class="flex items-center justify-between mb-1.5">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-7 h-7 rounded-full bg-brand-red text-white text-xs font-bold flex items-center justify-center">
+                                A
+                            </div>
+                            <span class="text-[13px] font-semibold text-slate-900">Ashley T.</span>
+                        </div>
+                        <span class="text-[10.5px] text-slate-400">Yesterday</span>
+                    </div>
+                    <div class="text-brand-red text-[11px] mb-1.5 tracking-tighter">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="text-[12.5px] text-slate-600 leading-relaxed">
+                        Smooth process from start to finish. Used my reward on our latest pet supplies order.
+                    </p>
+                </article>
+
+                <!-- Review 4 -->
+                <article class="bg-brand-surface border border-brand-border rounded-xl p-4">
+                    <div class="flex items-center justify-between mb-1.5">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-7 h-7 rounded-full bg-brand-red text-white text-xs font-bold flex items-center justify-center">
+                                M
+                            </div>
+                            <span class="text-[13px] font-semibold text-slate-900">Marcus L.</span>
+                        </div>
+                        <span class="text-[10.5px] text-slate-400">2 days ago</span>
+                    </div>
+                    <div class="text-brand-red text-[11px] mb-1.5 tracking-tighter">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="text-[12.5px] text-slate-600 leading-relaxed">
+                        Legit and simple to follow. Already redeemed part of my balance for pet essentials this week.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center mt-8 mb-2 space-y-2.5">
+            <div class="flex items-center justify-center gap-3 text-[11px] font-medium text-slate-500">
+                <button type="button" onclick="openPolicyModal('privacy')" class="hover:text-brand-red transition-colors underline-offset-2 hover:underline">
+                    Privacy Policy
+                </button>
+                <span class="text-slate-300" aria-hidden="true">&bull;</span>
+                <button type="button" onclick="openPolicyModal('terms')" class="hover:text-brand-red transition-colors underline-offset-2 hover:underline">
+                    Terms of Service
+                </button>
+                <span class="text-slate-300" aria-hidden="true">&bull;</span>
+                <button type="button" onclick="openPolicyModal('disclaimer')" class="hover:text-brand-red transition-colors underline-offset-2 hover:underline">
+                    Disclaimer
+                </button>
+            </div>
+            <p class="text-[11px] text-slate-400">
+                &copy; 2026 All rights reserved.
+            </p>
+        </footer>
+    </main>
+
+    <!-- Policy & Terms Modal -->
+    <div id="policyModal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="policyModalTitle" onclick="handleBackdropClick(event)">
+        <div class="bg-white w-full max-w-md rounded-2xl shadow-2xl border border-slate-100 overflow-hidden flex flex-col max-h-[80vh]">
+            <!-- Modal Header -->
+            <div class="flex items-center justify-between px-5 py-4 border-b border-slate-100">
+                <h3 id="policyModalTitle" class="font-serif font-bold text-lg text-slate-900">
+                    Privacy Policy
+                </h3>
+                <button type="button" onclick="closePolicyModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center transition-colors" aria-label="Close">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            <!-- Modal Body -->
+            <div id="policyModalContent" class="px-5 py-4 overflow-y-auto text-[13px] text-slate-600 leading-relaxed space-y-3">
+            </div>
+            <!-- Modal Footer -->
+            <div class="px-5 py-3 bg-slate-50 border-t border-slate-100 text-right">
+                <button type="button" onclick="closePolicyModal()" class="px-4 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition-colors">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fixed Bottom CTA Bar -->
+    <div class="sticky-bar fixed bottom-0 left-0 right-0 bg-white/95 border-t border-slate-100 shadow-sticky px-5 py-3.5 z-50">
+        <div class="max-w-md mx-auto">
+            <a href="https://linkthem.net/?offer_id=4901&aff_id=165890"
+               rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 bg-brand-red hover:bg-brand-redDark active:scale-[0.98] text-white font-bold text-[13.5px] tracking-[0.06em] uppercase py-3.5 px-6 rounded-xl shadow-md transition-all duration-150">
+                <span>Claim Now</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                </svg>
+            </a>
+        </div>
+    </div>
+
+    <script>
+        const policyData = {
+            privacy: {
+                title: 'Privacy Policy',
+                content: `
+                    <p><strong>Effective Date:</strong> December 2026</p>
+                    <p>We respect your privacy and are committed to protecting any personal information you share while using this promotional page. This policy explains how information is handled when you click through to our partner offers.</p>
+                    <p><strong>Information Collection:</strong> This landing page does not directly store your personal data. When you click "Claim Now," you will be redirected to a third-party promotional partner whose own privacy policy will apply to any information you submit.</p>
+                    <p><strong>Cookies &amp; Analytics:</strong> Standard technical cookies may be used to optimize mobile display, track offer performance, and prevent fraudulent activity.</p>
+                    <p><strong>Your Choices:</strong> You may disable cookies in your browser settings at any time or choose not to participate in third-party verification steps.</p>
+                `
+            },
+            terms: {
+                title: 'Terms of Service',
+                content: `
+                    <p><strong>Last Updated:</strong> December 2026</p>
+                    <p>By accessing this page, you agree to comply with these Terms of Service and all applicable local laws and regulations.</p>
+                    <p><strong>Eligibility:</strong> Promotional reward offers are generally open to legal residents meeting the age and participation requirements specified on the partner's offer page.</p>
+                    <p><strong>Program Requirements:</strong> To qualify for a $750 digital reward, participants must complete all required registration and verification steps outlined by the sponsoring partner.</p>
+                    <p><strong>No Warranty:</strong> Offer availability, terms, and reward fulfillment are managed solely by the third-party sponsor and may change without prior notice.</p>
+                `
+            },
+            disclaimer: {
+                title: 'Trademark Disclaimer',
+                content: `
+                    <p>This promotional website is an independent rewards program and is not affiliated with, endorsed by, or sponsored by PetSmart LLC.</p>
+                    <p>All trademarks, service marks, and brand names are the property of their respective owners. Participation in optional partner deals is required to claim the stated reward value.</p>
+                `
+            }
+        };
+
+        function openPolicyModal(type) {
+            const modal = document.getElementById('policyModal');
+            const title = document.getElementById('policyModalTitle');
+            const content = document.getElementById('policyModalContent');
+            const data = policyData[type];
+
+            if (!data) return;
+            title.textContent = data.title;
+            content.innerHTML = data.content;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        function closePolicyModal() {
+            const modal = document.getElementById('policyModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.classList.remove('overflow-hidden');
+        }
+
+        function handleBackdropClick(event) {
+            if (event.target.id === 'policyModal') {
+                closePolicyModal();
+            }
+        }
+
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') {
+                closePolicyModal();
+            }
+        });
+    </script>
+</body>
+</html>
