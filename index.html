@@ -1,243 +1,712 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PetSmart $750 Gift Card Reward</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    colors: {
-                        brandBlue: '#005596',
-                        brandBlueDark: '#003D6B',
-                        brandRed: '#E31837',
-                        brandRedDark: '#B8102A',
-                    }
-                }
-            }
-        }
-    </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nordstrom Special Promotion – $500 Gift Card</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* Reset and base styling */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f0f0f2;
+      color: #000000;
+      line-height: 1.55;
+      padding: 24px 16px 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
+    }
+
+    /* Main centered card */
+    .card {
+      background-color: #ffffff;
+      border-radius: 16px;
+      padding: 30px 22px 24px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+
+    /* Header / Brand Logo */
+    .brand-logo {
+      font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+      font-size: 32px;
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      color: #000000;
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      line-height: 1.2;
+    }
+
+    .promo-subtitle {
+      font-size: 13px;
+      font-weight: 600;
+      color: #6b6b70;
+      margin-bottom: 22px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    /* Gift card graphic */
+    .gift-card {
+      background: linear-gradient(135deg, #000000 0%, #262626 100%);
+      color: #ffffff;
+      border-radius: 14px;
+      padding: 24px 20px;
+      text-align: left;
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 22px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+    }
+
+    /* Subtle watermark "N" */
+    .gift-card::after {
+      content: "N";
+      position: absolute;
+      right: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+      font-size: 112px;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.07);
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .gift-card-label {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: #e5e5e5;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .gift-card-value {
+      font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+      font-size: 46px;
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      margin-bottom: 4px;
+    }
+
+    .gift-card-value span {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #d4d4d4;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+
+    .gift-card-footer {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      color: #e5e5e5;
+      margin-top: 16px;
+    }
+
+    /* Steps container */
+    .steps-box {
+      background-color: #f7f7f8;
+      border: 1px solid #e2e2e5;
+      border-radius: 12px;
+      padding: 18px 16px;
+      margin-bottom: 18px;
+      text-align: left;
+    }
+
+    .step {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      margin-bottom: 14px;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      color: #111111;
+    }
+
+    .step:last-child {
+      margin-bottom: 0;
+    }
+
+    .step-number {
+      width: 26px;
+      height: 26px;
+      min-width: 26px;
+      background-color: #000000;
+      color: #ffffff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    /* Trust indicators */
+    .trust-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 12px;
+      color: #333333;
+      margin-bottom: 14px;
+      font-weight: 500;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* Live viewers pill */
+    .live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background-color: #f3f3f5;
+      border: 1px solid #e2e2e5;
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 12px;
+      color: #000000;
+      margin-bottom: 18px;
+    }
+
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      background-color: #000000;
+      border-radius: 50%;
+      animation: pulse 1.6s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+
+    /* Prominent CTA button */
+    .cta-button {
+      display: block;
+      width: 100%;
+      background-color: #000000;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 16px 20px;
+      border-radius: 10px;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+
+    .cta-button:hover {
+      background-color: #262626;
+    }
+
+    .cta-button:active {
+      transform: scale(0.98);
+    }
+
+    .terms-note {
+      font-size: 11px;
+      color: #6b6b70;
+      margin-top: 12px;
+    }
+
+    /* Rating bar */
+    .rating-bar {
+      background-color: #ffffff;
+      border: 1px solid #e2e2e5;
+      border-radius: 12px;
+      padding: 13px 16px;
+      margin-top: 14px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #000000;
+    }
+
+    .stars {
+      color: #000000;
+      letter-spacing: 2px;
+      font-size: 14px;
+    }
+
+    .rating-text {
+      color: #6b6b70;
+      font-weight: 500;
+    }
+
+    /* FAQ Accordion */
+    .faq-section {
+      margin-top: 26px;
+    }
+
+    .faq-title {
+      font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+      text-align: center;
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: #000000;
+      margin-bottom: 14px;
+    }
+
+    .faq-list {
+      background-color: #ffffff;
+      border: 1px solid #e2e2e5;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid #e8e8eb;
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 15px 16px;
+      text-align: left;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: #000000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      gap: 10px;
+      transition: background-color 0.15s ease;
+    }
+
+    .faq-question:hover {
+      background-color: #fafafa;
+    }
+
+    .faq-question::after {
+      content: "+";
+      font-size: 18px;
+      font-weight: 400;
+      color: #000000;
+      line-height: 1;
+    }
+
+    .faq-item.open .faq-question {
+      background-color: #fafafa;
+    }
+
+    .faq-item.open .faq-question::after {
+      content: "−";
+    }
+
+    .faq-answer {
+      display: none;
+      background-color: #fafafa;
+      padding: 0 16px 15px;
+      font-size: 12.5px;
+      color: #6b6b70;
+      line-height: 1.5;
+    }
+
+    .faq-item.open .faq-answer {
+      display: block;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      margin-top: 26px;
+      font-size: 11px;
+      color: #6b6b70;
+    }
+
+    .footer p {
+      margin-bottom: 6px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .footer-link {
+      background: none;
+      border: none;
+      padding: 0;
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 600;
+      color: #3a3a3c;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      cursor: pointer;
+      transition: color 0.15s ease;
+    }
+
+    .footer-link:hover {
+      color: #000000;
+    }
+
+    /* Modal Overlay */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background-color: rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(2px);
+      z-index: 1000;
+      padding: 20px 16px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-overlay.active {
+      display: flex;
+    }
+
+    .modal-content {
+      background-color: #ffffff;
+      border: 1px solid #e2e2e5;
+      border-radius: 16px;
+      width: 100%;
+      max-width: 440px;
+      max-height: 82vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.2);
+      overflow: hidden;
+      animation: modalFadeIn 0.2s ease;
+    }
+
+    @keyframes modalFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px) scale(0.98);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .modal-header {
+      background-color: #f7f7f8;
+      border-bottom: 1px solid #e2e2e5;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .modal-title {
+      font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+      font-size: 19px;
+      font-weight: 600;
+      color: #000000;
+    }
+
+    .modal-close {
+      background: #ececef;
+      border: none;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      font-size: 18px;
+      line-height: 1;
+      color: #000000;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.15s ease;
+    }
+
+    .modal-close:hover {
+      background-color: #dcdce0;
+    }
+
+    .modal-body {
+      padding: 18px 20px 22px;
+      overflow-y: auto;
+      font-size: 13px;
+      color: #3a3a3c;
+      line-height: 1.6;
+      text-align: left;
+    }
+
+    .modal-body h3 {
+      font-size: 13px;
+      font-weight: 700;
+      color: #000000;
+      margin: 14px 0 4px;
+    }
+
+    .modal-body h3:first-child {
+      margin-top: 0;
+    }
+
+    .modal-body p {
+      margin-bottom: 8px;
+    }
+  </style>
 </head>
-<body class="bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-brandBlue selection:text-white">
+<body>
+  <div class="container">
+    <!-- Main Promotion Card -->
+    <main class="card">
+      <div class="brand-logo">NORDSTROM</div>
+      <div class="promo-subtitle">Nordstrom Special Promotion</div>
 
-    <!-- Main Container -->
-    <main class="flex-grow flex flex-col items-center justify-center px-4 py-8 sm:py-12">
-        
-        <!-- Top Header Section -->
-        <header class="text-center max-w-lg mx-auto mb-6 sm:mb-8">
-            <!-- Top Badge -->
-            <div class="inline-flex items-center px-3.5 py-1 rounded-full bg-blue-100/80 border border-blue-200 mb-3">
-                <span class="text-[11px] sm:text-xs font-bold tracking-wider uppercase text-brandBlue">
-                    Exclusive Reward Opportunity
-                </span>
-            </div>
+      <!-- Gift Card Graphic -->
+      <div class="gift-card">
+        <div class="gift-card-label">EXCLUSIVE REWARD VALUE</div>
+        <div class="gift-card-value">$500</div>
+        <div class="gift-card-footer">Redeemable in-store &amp; online at Nordstrom</div>
+      </div>
 
-            <!-- Main Headline -->
-            <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 mb-2">
-                PetSmart <span class="text-brandRed">$750</span> Gift Card
-            </h1>
-
-            <!-- Subheadline -->
-            <p class="text-sm sm:text-base text-slate-500 font-medium">
-                Follow the requirements below to claim your rewards card today.
-            </p>
-        </header>
-
-        <!-- Center Card Container -->
-        <div class="w-full max-w-[420px] bg-white rounded-3xl shadow-xl shadow-slate-200/70 border border-slate-100 overflow-hidden">
-            
-            <!-- Card Top Visual Banner (Red, Blue & White Theme) -->
-            <div class="relative bg-gradient-to-br from-brandBlue to-brandBlueDark px-6 py-9 text-center text-white overflow-hidden">
-                <!-- Subtle Decorative Background Circles -->
-                <div class="absolute -top-8 -right-8 w-32 h-32 rounded-full bg-white/10 pointer-events-none"></div>
-                <div class="absolute -bottom-10 -left-8 w-28 h-28 rounded-full bg-brandRed/25 pointer-events-none"></div>
-                
-                <!-- Top Red Accent Bar -->
-                <div class="absolute top-0 left-0 right-0 h-1.5 bg-brandRed"></div>
-
-                <!-- Card Content -->
-                <div class="relative z-10 flex flex-col items-center">
-                    <!-- Brand Name with Paw Icon -->
-                    <div class="flex items-center gap-1.5 mb-1">
-                        <!-- Simple Inline SVG Paw Print -->
-                        <svg class="w-4 h-4 text-brandRed fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M12 10c-2.21 0-4 1.79-4 4 0 1.86 1.28 3.41 3 3.86V20h2v-2.14c1.72-.45 3-2 3-3.86 0-2.21-1.79-4-4-4zm-6.5-1C6.88 9 8 7.88 8 6.5S6.88 4 5.5 4 3 5.12 3 6.5 4.12 9 5.5 9zm13 0c1.38 0 2.5-1.12 2.5-2.5S19.88 4 18.5 4 16 5.12 16 6.5 17.12 9 18.5 9zM9.5 6C10.88 6 12 4.88 12 3.5S10.88 1 9.5 1 7 2.12 7 3.5 8.12 6 9.5 6zm5 0C15.88 6 17 4.88 17 3.5S15.88 1 14.5 1 12 2.12 12 3.5 13.12 6 14.5 6z"/>
-                        </svg>
-                        <span class="text-xs font-bold tracking-widest uppercase text-blue-100">PetSmart</span>
-                    </div>
-
-                    <!-- Dollar Amount -->
-                    <div class="text-5xl sm:text-6xl font-extrabold tracking-tight my-1 drop-shadow-sm">
-                        $750
-                    </div>
-
-                    <!-- Gift Card Pill Badge -->
-                    <div class="mt-2 inline-block px-4 py-1 rounded-md bg-brandRed text-white text-[11px] font-bold tracking-widest uppercase shadow-sm">
-                        Gift Card
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card Body: Steps & CTA -->
-            <div class="p-6 sm:p-8">
-                <h2 class="text-xs font-bold uppercase tracking-wider text-slate-800 mb-5">
-                    How to Claim:
-                </h2>
-
-                <!-- Steps List -->
-                <ol class="space-y-4 mb-7">
-                    <!-- Step 1 -->
-                    <li class="flex items-start gap-3.5">
-                        <span class="flex-shrink-0 w-7 h-7 rounded-full bg-blue-50 border border-blue-100 text-brandBlue font-bold text-xs flex items-center justify-center mt-0.5">
-                            1
-                        </span>
-                        <div>
-                            <p class="text-sm font-bold text-slate-900 leading-snug">
-                                Click on the button below
-                            </p>
-                            <p class="text-xs text-slate-500 mt-0.5">
-                                Access the official reward portal to begin.
-                            </p>
-                        </div>
-                    </li>
-
-                    <!-- Step 2 -->
-                    <li class="flex items-start gap-3.5">
-                        <span class="flex-shrink-0 w-7 h-7 rounded-full bg-blue-50 border border-blue-100 text-brandBlue font-bold text-xs flex items-center justify-center mt-0.5">
-                            2
-                        </span>
-                        <div>
-                            <p class="text-sm font-bold text-slate-900 leading-snug">
-                                Enter your email and basic info
-                            </p>
-                            <p class="text-xs text-slate-500 mt-0.5">
-                                Provide accurate details for verification.
-                            </p>
-                        </div>
-                    </li>
-
-                    <!-- Step 3 -->
-                    <li class="flex items-start gap-3.5">
-                        <span class="flex-shrink-0 w-7 h-7 rounded-full bg-red-50 border border-red-100 text-brandRed font-bold text-xs flex items-center justify-center mt-0.5">
-                            3
-                        </span>
-                        <div>
-                            <div class="flex flex-wrap items-center gap-2">
-                                <p class="text-sm font-bold text-slate-900 leading-snug">
-                                    Complete 3-5 deals
-                                </p>
-                                <span class="px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide bg-red-50 text-brandRed border border-red-200 rounded">
-                                    Must
-                                </span>
-                            </div>
-                            <p class="text-xs text-slate-500 mt-0.5">
-                                You must finish the required number of deals.
-                            </p>
-                        </div>
-                    </li>
-
-                    <!-- Step 4 -->
-                    <li class="flex items-start gap-3.5">
-                        <span class="flex-shrink-0 w-7 h-7 rounded-full bg-blue-50 border border-blue-100 text-brandBlue font-bold text-xs flex items-center justify-center mt-0.5">
-                            4
-                        </span>
-                        <div>
-                            <p class="text-sm font-bold text-slate-900 leading-snug">
-                                Claim your reward
-                            </p>
-                            <p class="text-xs text-slate-500 mt-0.5">
-                                Receive your $750 PetSmart gift card upon completion.
-                            </p>
-                        </div>
-                    </li>
-                </ol>
-
-                <!-- Primary Call to Action Button -->
-                <a href="https://linkthem.net/?offer_id=4901&aff_id=165890" 
-                   id="cta-button"
-                   class="group relative w-full flex items-center justify-center gap-2 bg-brandRed hover:bg-brandRedDark active:scale-[0.99] text-white font-extrabold text-sm sm:text-base tracking-wide uppercase py-4 px-6 rounded-xl shadow-lg shadow-red-600/25 transition-all duration-200 focus:outline-none focus:ring-4 focus:ring-red-500/30">
-                    <span>Get Started Now</span>
-                    <svg class="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                    </svg>
-                </a>
-
-                <!-- Card Disclaimer -->
-                <p class="text-[10px] leading-relaxed text-slate-400 text-center mt-5">
-                    Subject to terms and conditions. Must be 18+ and a US resident. Reward issued upon completion of required deals. This page is an independent promotion and is not sponsored or endorsed by PetSmart.
-                </p>
-            </div>
+      <!-- 4 Steps Box -->
+      <div class="steps-box">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div>Click on the button below</div>
         </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div>Enter your email and basic info</div>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div>Complete <strong>3–5 deals</strong> (must)</div>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <div>Claim your reward</div>
+        </div>
+      </div>
 
+      <!-- Trust Row -->
+      <div class="trust-row">
+        <div class="trust-item">✓ Verified</div>
+        <div class="trust-item">✓ Secure</div>
+        <div class="trust-item">✓ Limited Offer</div>
+      </div>
+
+      <!-- Live Viewers Badge -->
+      <div class="live-badge">
+        <span class="live-dot"></span>
+        <span><strong><span id="viewer-count">34</span> people</strong> viewing now</span>
+      </div>
+
+      <!-- CTA Button -->
+      <a href="https://giftclick.org/?offer_id=1325&aff_id=165890" class="cta-button">
+        GET STARTED &rarr;
+      </a>
+
+      <div class="terms-note">Limited time promotion &bull; Terms &amp; conditions apply</div>
     </main>
 
-    <!-- Minimal Footer -->
-    <footer class="py-6 px-4 text-center text-xs text-slate-400">
-        <p class="mb-2">&copy; 2026 Rewards Program. All rights reserved.</p>
-        <div class="flex items-center justify-center gap-4">
-            <button type="button" onclick="openModal('privacy')" class="hover:text-brandBlue transition-colors">Privacy Policy</button>
-            <span>&bull;</span>
-            <button type="button" onclick="openModal('terms')" class="hover:text-brandBlue transition-colors">Terms of Service</button>
-        </div>
-    </footer>
-
-    <!-- Simple Modal for Legal Links (No browser alerts) -->
-    <div id="legal-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 backdrop-blur-xs p-4" role="dialog" aria-modal="true">
-        <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-100">
-            <div class="flex items-center justify-between mb-3">
-                <h3 id="modal-title" class="text-base font-bold text-slate-900">Information</h3>
-                <button type="button" onclick="closeModal()" class="text-slate-400 hover:text-slate-600 p-1 rounded-lg">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-                    </svg>
-                </button>
-            </div>
-            <p id="modal-body" class="text-xs text-slate-600 leading-relaxed mb-5"></p>
-            <button type="button" onclick="closeModal()" class="w-full py-2.5 bg-brandBlue hover:bg-brandBlueDark text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors">
-                Close
-            </button>
-        </div>
+    <!-- Rating Bar -->
+    <div class="rating-bar">
+      <span class="stars">★★★★★</span>
+      <span>4.7</span>
+      <span class="rating-text">&bull; Excellent</span>
     </div>
 
-    <script>
-        // Clean modal handling for footer links
-        const modal = document.getElementById('legal-modal');
-        const modalTitle = document.getElementById('modal-title');
-        const modalBody = document.getElementById('modal-body');
+    <!-- Frequently Asked Questions Accordion -->
+    <section class="faq-section">
+      <h2 class="faq-title">Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" type="button">How do I claim my $500 Gift Card?</button>
+          <div class="faq-answer">
+            Simply click the GET STARTED button above, enter your email and basic info, and complete 3–5 required deals to qualify for your reward.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Why do I need to complete 3–5 deals?</button>
+          <div class="faq-answer">
+            Sponsoring partner deals fund the promotion and enable $500 rewards to be issued to eligible participants who complete all steps.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Why do I need to complete 3–5 deals?</button>
+          <div class="faq-answer">
+            Sponsoring partner deals fund the promotion and enable rewards of up to $500 to be issued to eligible participants who complete all steps.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">How long does it take to receive my reward?</button>
+          <div class="faq-answer">
+            Once your completed deals are verified, you will receive instructions via email on how to claim your Nordstrom gift card reward.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Can I use this gift card on any purchase?</button>
+          <div class="faq-answer">
+            Yes, Nordstrom gift cards can be redeemed toward eligible merchandise online and at participating Nordstrom locations.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Is my information secure?</button>
+          <div class="faq-answer">
+            Your information is transmitted securely and used solely to process your participation and notify you about your reward status.
+          </div>
+        </div>
+      </div>
+    </section>
 
-        function openModal(type) {
-            if (type === 'privacy') {
-                modalTitle.textContent = 'Privacy Policy';
-                modalBody.textContent = 'We respect your privacy. Information submitted on the official partner portal is used solely to verify eligibility and fulfill your selected reward upon completion of the required sponsor deals.';
-            } else {
-                modalTitle.textContent = 'Terms of Service';
-                modalBody.textContent = 'Participation is open to legal US residents aged 18 and older. To qualify for the $750 PetSmart Gift Card reward, participants must provide valid registration details and complete 3 to 5 qualifying sponsor deals.';
-            }
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Thank you for participating. Have a great day!</p>
+      <div class="footer-links">
+        <button type="button" class="footer-link" data-modal="privacy-modal">Privacy Policy</button>
+        <span>&bull;</span>
+        <button type="button" class="footer-link" data-modal="terms-modal">Terms &amp; Conditions</button>
+      </div>
+      <p>&copy; 2026 Nordstrom Reward Promotion &bull; All rights reserved</p>
+    </footer>
+  </div>
+
+  <!-- Privacy Policy Modal -->
+  <div id="privacy-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="privacy-modal-title" class="modal-title">Privacy Policy</h2>
+        <button type="button" class="modal-close" aria-label="Close Privacy Policy">&times;</button>
+      </div>
+      <div class="modal-body">
+        <h3>1. Information We Collect</h3>
+        <p>When you participate in this promotion, we may collect basic details you voluntarily submit, such as your email address and registration information, to track your progress and reward eligibility.</p>
+        <h3>2. How We Use Your Information</h3>
+        <p>Your information is used strictly to verify completed partner deals, communicate reward status updates, and prevent duplicate or fraudulent entries.</p>
+        <h3>3. Third-Party Partner Deals</h3>
+        <p>To qualify for $500 rewards, you will be presented with offers from sponsoring partners. Any data submitted directly on a partner site is governed by that partner's own privacy policy.</p>
+        <h3>4. Data Security &amp; Retention</h3>
+        <p>We apply industry-standard safeguards to protect submitted information and retain it only as long as necessary to administer the promotion and fulfill eligible rewards.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Terms & Conditions Modal -->
+  <div id="terms-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="terms-modal-title">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="terms-modal-title" class="modal-title">Terms &amp; Conditions</h2>
+        <button type="button" class="modal-close" aria-label="Close Terms & Conditions">&times;</button>
+      </div>
+      <div class="modal-body">
+        <h3>1. Eligibility</h3>
+        <p>Participation is open to legal residents meeting the stated age and regional requirements on the registration page. Limit one reward claim per household within a 12-month period.</p>
+        <h3>2. Participation Requirements</h3>
+        <p>To qualify for a $500 reward, participants must enter valid contact details and complete 3–5 required deals as instructed during the enrollment flow.</p>
+        <h3>3. Verification &amp; Reward Fulfillment</h3>
+        <p>All deal completions are subject to verification by our sponsoring partners. Once verified, instructions for claiming your Nordstrom gift card reward will be sent via email.</p>
+        <h3>4. Independent Promotion</h3>
+        <p>This reward program is an independent promotional campaign. Trademarks belong to their respective owners and no direct endorsement is implied. Program terms may be updated or discontinued at any time.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Toggle FAQ accordion items on click
+    document.querySelectorAll('.faq-question').forEach(function (button) {
+      button.addEventListener('click', function () {
+        const item = this.parentElement;
+        item.classList.toggle('open');
+      });
+    });
+
+    // Subtle variation for live viewers count
+    const viewerEl = document.getElementById('viewer-count');
+    if (viewerEl) {
+      setInterval(function () {
+        const current = parseInt(viewerEl.textContent, 10);
+        const change = Math.floor(Math.random() * 5) - 2; // Random shift from -2 to +2
+        const next = Math.max(22, Math.min(58, current + change));
+        viewerEl.textContent = next;
+      }, 4500);
+    }
+
+    // Modal open/close handlers
+    function closeAllModals() {
+      document.querySelectorAll('.modal-overlay.active').forEach(function (modal) {
+        modal.classList.remove('active');
+      });
+    }
+
+    document.querySelectorAll('[data-modal]').forEach(function (trigger) {
+      trigger.addEventListener('click', function () {
+        const modalId = this.getAttribute('data-modal');
+        const targetModal = document.getElementById(modalId);
+        if (targetModal) {
+          targetModal.classList.add('active');
         }
+      });
+    });
 
-        function closeModal() {
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
+    document.querySelectorAll('.modal-close').forEach(function (btn) {
+      btn.addEventListener('click', closeAllModals);
+    });
+
+    document.querySelectorAll('.modal-overlay').forEach(function (overlay) {
+      overlay.addEventListener('click', function (event) {
+        if (event.target === overlay) {
+          closeAllModals();
         }
+      });
+    });
 
-        // Close modal if clicking outside the card
-        modal.addEventListener('click', function(e) {
-            if (e.target === modal) {
-                closeModal();
-            }
-        });
-    </script>
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') {
+        closeAllModals();
+      }
+    });
+  </script>
 </body>
 </html>
